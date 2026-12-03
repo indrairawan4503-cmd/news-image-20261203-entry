@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
+.page{width:1024px;height:1024px;background:#fdfbf5;border:6px solid #111;margin:0 auto;overflow:hidden}
+/* ---------- MASTHEAD (112) ---------- */
+.masthead{height:112px;background:#111;color:#fdfbf5;padding:8px 18px 6px;text-align:center;border-bottom:4px solid #b3001b}
+.masthead .kicker{font-size:11px;letter-spacing:5px;color:#e8c85a;font-weight:bold}
+.masthead h1{font-family:Georgia,'Times New Roman',serif;font-size:44px;line-height:1.05;letter-spacing:1px}
+.masthead .date{font-family:Georgia,serif;font-size:23px;font-weight:bold;color:#fff;margin-top:2px;letter-spacing:1px}
+.masthead .date span{color:#e8c85a}
+.masthead .sub{font-size:11px;letter-spacing:2px;color:#ccc;margin-top:3px}
+/* ---------- TIMELINE (40) ---------- */
+.timeline{display:flex;background:#b3001b;color:#fff;height:40px;align-items:stretch;border-bottom:3px solid #111}
+.timeline .tl-label{background:#111;color:#e8c85a;font-size:10px;font-weight:bold;letter-spacing:2px;display:flex;align-items:center;padding:0 10px}
+.timeline .tl-item{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 8px;border-left:1px solid rgba(255,255,255,.35)}
+.timeline .tl-item b{font-size:12px;letter-spacing:.5px}
+.timeline .tl-item i{font-style:normal;font-size:10px;color:#ffd9d9}
+/* ---------- MAP + TOP 10 (224) ---------- */
+.mid{display:flex;height:224px;border-bottom:3px solid #111}
+.mapwrap{width:600px;background:#cfe3ee;position:relative;border-right:3px solid #111}
+.mapwrap .maptitle{position:absolute;top:5px;left:10px;font-size:11px;font-weight:bold;letter-spacing:2px;background:rgba(255,255,255,.85);padding:2px 8px;border:1px solid #111}
+.mapwrap .mapfoot{position:absolute;bottom:4px;left:10px;font-size:10px;background:rgba(255,255,255,.85);padding:2px 6px;border:1px solid #999}
+.top10{flex:1;background:#fdfbf5;padding:6px 12px 4px}
+.top10 h2{font-family:Georgia,serif;font-size:16px;border-bottom:2px solid #111;padding-bottom:2px;margin-bottom:3px}
+.top10 h2 span{color:#b3001b}
+.top10 ol{list-style:none}
+.top10 li{font-size:12px;line-height:1.2;padding:1.5px 0;border-bottom:1px dotted #bbb}
+.top10 li b{color:#b3001b;font-size:12px}
+.top10 li .tag{font-size:10px;color:#555}
+/* ---------- HERO: ALASKA QUAKE (180) ---------- */
+.hero{height:180px;background:#0b2545;color:#fff;position:relative;overflow:hidden;border-bottom:3px solid #111}
+.hero svg.waves{position:absolute;left:0;bottom:0;width:1024px;height:180px}
+.hero .herotext{position:absolute;left:20px;top:12px;width:640px}
+.hero .herotext .eyebrow{font-size:11px;letter-spacing:3px;color:#ffd166;font-weight:bold}
+.hero .herotext h2{font-family:Georgia,serif;font-size:42px;line-height:1;margin-top:3px}
+.hero .herotext h2 span{color:#ffd166}
+.hero .herotext p{font-size:14px;margin-top:6px;line-height:1.3;color:#eaf2ff}
+.hero .seis{position:absolute;right:18px;top:12px;width:300px;background:rgba(0,0,0,.5);border:1px solid #5a7ba6;padding:7px 10px}
+.hero .seis b{font-size:11px;letter-spacing:2px;color:#ff6b6b}
+.hero .seis p{font-size:11.5px;line-height:1.35;margin-top:3px;color:#dcebf7}
+/* ---------- REGION COLUMNS (356) ---------- */
+.regions{display:flex;height:356px;background:#fdfbf5}
+.col{flex:1;border-right:1px solid #bbb;padding:7px 7px 4px}
+.col:last-child{border-right:none}
+.col h3{font-family:Georgia,serif;font-size:12.5px;background:#111;color:#fff;text-align:center;padding:4px 2px;margin-bottom:6px;letter-spacing:.5px}
+.col h3.red{background:#b3001b}
+.story{margin-bottom:6px;padding-bottom:6px;border-bottom:1px dotted #bbb}
+.story:last-child{border-bottom:none}
+.story b{font-size:11px;line-height:1.2;display:block}
+.story span{font-size:9.5px;line-height:1.25;color:#333;display:block;margin-top:2px}
+/* ---------- NUMBERS STRIP (100) ---------- */
+.numbers{height:100px;background:#111;color:#fff;display:flex;align-items:stretch;border-top:3px solid #b3001b}
+.numbers .nlabel{width:150px;background:#b3001b;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Georgia,serif;font-size:15px;font-weight:bold;line-height:1.25;padding:0 8px}
+.num{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px solid #444}
+.num b{font-family:Georgia,serif;font-size:24px;color:#ffd166}
+.num span{font-size:9px;letter-spacing:.5px;color:#ddd;text-align:center;line-height:1.25;padding:0 3px}
+</style></head><body>
+<div class="page">
+
+  <div class="masthead">
+    <div class="kicker">THE WORLD IN ONE IMAGE &nbsp;·&nbsp; 30+ STORIES &nbsp;·&nbsp; 7 REGIONS</div>
+    <h1>The World in One Image</h1>
+    <div class="date">THURSDAY <span>3 DECEMBER 2026</span></div>
+    <div class="sub">SUMMIT IN BEIJING &nbsp;·&nbsp; BUFFETT DIES AT 96 &nbsp;·&nbsp; ALASKA SHAKEN BY 7.5 QUAKE &nbsp;·&nbsp; KYIV STRUCK</div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-label">THE DAY<br>IN ORDER</div>
+    <div class="tl-item"><b>① BEIJING SUMMIT</b><i>Kim meets Xi, 21-gun salute</i></div>
+    <div class="tl-item"><b>② TRIBUTES POUR IN</b><i>Buffett, 96, mourned worldwide</i></div>
+    <div class="tl-item"><b>③ KYIV UNDER FIRE</b><i>Strikes kill 8, envoy home hit</i></div>
+    <div class="tl-item"><b>④ ALASKA SHAKES</b><i>7.5 quake, tsunami warning</i></div>
+    <div class="tl-item"><b>⑤ WASHINGTON VOTES</b><i>House: release Epstein files</i></div>
+  </div>
+
+  <div class="mid">
+    <div class="mapwrap">
+      <div class="maptitle">WHERE THE DAY HAPPENED — 10 TOP STORIES, PINNED</div>
+      <svg width="600" height="204" viewBox="0 0 600 216" style="display:block;margin-top:16px">
+        <rect x="0" y="0" width="600" height="216" fill="#cfe3ee"/>
+        <!-- North America -->
+        <path d="M18,18 L60,8 L110,4 L160,10 L200,22 L215,32 L205,40 L190,38 L180,48 L172,58 L168,66 L150,72 L135,66 L120,78 L105,88 L95,80 L75,72 L55,60 L30,50 L18,35 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- Greenland -->
+        <path d="M225,6 L245,2 L258,10 L250,22 L232,20 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- South America -->
+        <path d="M168,84 L195,80 L225,86 L242,100 L235,125 L215,150 L195,158 L185,135 L172,110 L165,95 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- Europe -->
+        <path d="M288,28 L300,14 L320,8 L338,14 L352,22 L360,32 L348,40 L340,48 L325,50 L310,46 L295,44 L286,36 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <path d="M292,22 L300,18 L304,26 L296,30 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- Africa -->
+        <path d="M282,52 L300,48 L330,46 L355,52 L365,62 L360,80 L355,100 L348,122 L335,128 L322,112 L305,95 L285,80 L275,66 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <ellipse cx="378" cy="112" rx="5" ry="9" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- Asia -->
+        <path d="M360,30 L380,12 L420,4 L470,4 L520,12 L545,22 L540,38 L525,44 L505,40 L495,48 L480,44 L470,55 L455,62 L440,58 L425,66 L405,60 L390,55 L375,48 L362,40 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <path d="M415,60 L430,58 L435,75 L425,95 L418,80 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <path d="M455,62 L470,60 L475,75 L462,85 L455,72 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <path d="M535,40 L542,36 L545,46 L538,50 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- Australia -->
+        <path d="M505,110 L540,105 L560,115 L555,130 L530,135 L510,128 Z" fill="#e8dcc0" stroke="#8a7d5a" stroke-width="1"/>
+        <!-- pins -->
+        <g font-family="Arial" font-size="11" font-weight="bold" text-anchor="middle">
+          <g><circle cx="17" cy="28" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="17" y="32" fill="#fff">6</text></g>
+          <g><circle cx="140" cy="40" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="140" y="44" fill="#fff">2</text></g>
+          <g><circle cx="135" cy="67" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="135" y="71" fill="#fff">7</text></g>
+          <g><circle cx="172" cy="43" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="172" y="47" fill="#fff">8</text></g>
+          <g><circle cx="273" cy="65" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="273" y="69" fill="#fff">3</text></g>
+          <g><circle cx="296" cy="24" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="296" y="28" fill="#fff">10</text></g>
+          <g><circle cx="338" cy="15" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="338" y="19" fill="#fff">9</text></g>
+          <g><circle cx="355" cy="33" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="355" y="37" fill="#fff">4</text></g>
+          <g><circle cx="363" cy="52" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="363" y="56" fill="#fff">5</text></g>
+          <g><circle cx="494" cy="42" r="10" fill="#b3001b" stroke="#fff" stroke-width="2"/><text x="494" y="46" fill="#fff">1</text></g>
+        </g>
+      </svg>
+      <div class="mapfoot">Numbers on the map match the Top 10 list → &nbsp;Drawn map, not to scale</div>
+    </div>
+    <div class="top10">
+      <h2>TOP 10 <span>— THE DAY'S BIGGEST STORIES</span></h2>
+      <ol>
+        <li><b>1</b> Kim–Xi summit in Beijing <span class="tag">— 21-gun salute, first state visit in ~44 yrs</span></li>
+        <li><b>2</b> Warren Buffett dies at 96 <span class="tag">— led Berkshire six decades</span></li>
+        <li><b>3</b> Migrant boat capsizes off Mauritania <span class="tag">— at least 224 dead</span></li>
+        <li><b>4</b> Strikes hit Kyiv, 8 killed <span class="tag">— envoy's residence damaged</span></li>
+        <li><b>5</b> UN: Israel may have committed war crimes in Lebanon</li>
+        <li><b>6</b> 7.5 quake off Alaska <span class="tag">— tsunami warning issued</span></li>
+        <li><b>7</b> 6.8 quake rattles southern Mexico <span class="tag">— felt in the capital</span></li>
+        <li><b>8</b> US House votes to force release of more Epstein files</li>
+        <li><b>9</b> Estonia closes border with Russia indefinitely</li>
+        <li><b>10</b> Michael Caine dies at 93 <span class="tag">— two-time Oscar winner</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="hero">
+    <svg class="waves" viewBox="0 0 1024 180" preserveAspectRatio="none">
+      <path d="M0,118 C120,92 220,135 360,112 C500,90 620,130 760,110 C880,94 960,116 1024,106 L1024,180 L0,180 Z" fill="#16406e"/>
+      <path d="M0,140 C140,118 260,152 400,134 C540,116 660,150 800,132 C900,120 980,136 1024,130 L1024,180 L0,180 Z" fill="#1d5a8a"/>
+      <path d="M0,162 C160,146 300,170 460,156 C620,142 760,168 900,154 C960,148 1000,154 1024,150 L1024,180 L0,180 Z" fill="#2a7ab0"/>
+      <polyline points="0,150 60,150 75,126 90,170 105,134 120,156 150,150 210,150 225,122 240,172 255,132 270,154 300,150 360,150 375,124 390,170 405,136 420,154 450,150 520,150 535,122 550,172 565,134 580,156 620,150 700,150 715,124 730,170 745,136 760,154 800,150 880,150 895,124 910,170 925,136 940,154 980,150 1024,150" fill="none" stroke="#ff6b6b" stroke-width="2.5"/>
+    </svg>
+    <div class="herotext">
+      <div class="eyebrow">HERO STORY — THE EARTH MOVED TWICE</div>
+      <h2>MAGNITUDE <span>7.5</span></h2>
+      <p><b>Powerful earthquake strikes off Alaska's Aleutian Islands — tsunami warning issued.</b><br>Hours apart, a 6.8 quake rattles southern Mexico, felt in the capital.</p>
+    </div>
+    <div class="seis">
+      <b>SEISMOGRAPH — 3 DEC</b>
+      <p>Two major quakes in one day: Alaska 7.5, then Mexico 6.8. Warnings sounded along Pacific coasts.</p>
+    </div>
+  </div>
+
+  <div class="regions">
+    <div class="col">
+      <h3>ASIA</h3>
+      <div class="story"><b>Kim–Xi summit in Beijing</b><span>Armored train, 21-gun salute, tea meeting.</span></div>
+      <div class="story"><b>Pakistan–Russia talks</b><span>Sharif meets Putin; trade and energy ties.</span></div>
+      <div class="story"><b>India passes Delimitation Bill</b><span>Lok Sabha 363–166; 850 seats, 33% quota.</span></div>
+      <div class="story"><b>India GDP grows 7.9%</b><span>Q2 growth 7.9% for 2026–27.</span></div>
+      <div class="story"><b>Myanmar bus crash kills 24</b><span>At least 24 dead, students and staff.</span></div>
+    </div>
+    <div class="col">
+      <h3>EUROPE</h3>
+      <div class="story"><b>Estonia shuts Russia border</b><span>Closed indefinitely; sabotage, arson fears.</span></div>
+      <div class="story"><b>EVs pass petrol in EU</b><span>EVs outsell petrol over 12 months, a first.</span></div>
+      <div class="story"><b>NATO nears €70bn for Ukraine</b><span>Allies near €70bn goal; same eyed for 2027.</span></div>
+      <div class="story"><b>Shadow-fleet tanker stopped</b><span>Suspected Russian tanker held for check.</span></div>
+      <div class="story"><b>Gaia Data Release 4</b><span>ESA unveils latest star catalogue, 2 Dec.</span></div>
+    </div>
+    <div class="col">
+      <h3>AMERICAS</h3>
+      <div class="story"><b>Buffett dies at 96</b><span>Led Berkshire Hathaway six decades.</span></div>
+      <div class="story"><b>House votes: release Epstein files</b><span>Bill forces release of more Epstein files.</span></div>
+      <div class="story"><b>Storm floods California</b><span>Flash floods, evacuations, rescues.</span></div>
+      <div class="story"><b>DOJ subpoenas Nvidia</b><span>Criminal inquiry; alleged chips to China.</span></div>
+      <div class="story"><b>Schumer keeps Senate post</b><span>Survives challenge; reelected leader.</span></div>
+    </div>
+    <div class="col">
+      <h3 class="red">MIDDLE EAST</h3>
+      <div class="story"><b>UN: possible war crimes in Lebanon</b><span>War crimes, crimes against humanity found.</span></div>
+      <div class="story"><b>Two MSF staff killed in Gaza</b><span>Killed in Israeli strike on a Gaza clinic.</span></div>
+      <div class="story"><b>Settlers set fire to churches</b><span>Attacks on churches in occupied West Bank.</span></div>
+      <div class="story"><b>Iran used Starlink in attacks</b><span>Satellites used in attacks on US forces.</span></div>
+      <div class="story"><b>Guterres: US strike on Iran "a clear error"</b><span>UN chief: it endangers regional stability.</span></div>
+    </div>
+    <div class="col">
+      <h3>AFRICA</h3>
+      <div class="story"><b>224 dead in boat disaster</b><span>Boat from Senegal to Spain capsizes.</span></div>
+      <div class="story"><b>DR Congo halts cobalt exports</b><span>Top producer moves to shore up prices.</span></div>
+      <div class="story"><b>Two of the day's biggest stories</b><span>See pin 3 on the map above.</span></div>
+    </div>
+    <div class="col">
+      <h3>MARKETS</h3>
+      <div class="story"><b>Brent crude above $96</b><span>Oil climbs on Hormuz shipping fears.</span></div>
+      <div class="story"><b>Sensex down 852</b><span>Falls to 83,630; Nifty at 25,670.</span></div>
+      <div class="story"><b>Tata backs Air India</b><span>₹11,500 crore infusion; ₹22,238 cr loss.</span></div>
+      <div class="story"><b>NVIDIA's 200,000-GPU buildout</b><span>200,000-GPU AI buildout announced.</span></div>
+      <div class="story"><b>China tested space weapon</b><span>October test revealed in Reuters exclusive.</span></div>
+    </div>
+    <div class="col">
+      <h3>SPORT &amp; CULTURE</h3>
+      <div class="story"><b>Michael Caine dies at 93</b><span>Two-time Academy Award winner.</span></div>
+      <div class="story"><b>Messi's Miami knocked out</b><span>Miami falls out of MLS Cup playoffs.</span></div>
+      <div class="story"><b>India–NZ Test drawn</b><span>Drawn; series 0–0, Rahul player of series.</span></div>
+      <div class="story"><b>Word of the Year: "slopaganda"</b><span>Oxford's term for AI online propaganda.</span></div>
+      <div class="story"><b>Two new de-extinction pups</b><span>Baer and Ghost join pack — now five.</span></div>
+    </div>
+  </div>
+
+  <div class="numbers">
+    <div class="nlabel">THE DAY<br>IN NUMBERS</div>
+    <div class="num"><b>7.5</b><span>ALASKA QUAKE MAGNITUDE</span></div>
+    <div class="num"><b>224</b><span>DEAD OFF MAURITANIA</span></div>
+    <div class="num"><b>96</b><span>BUFFETT'S AGE</span></div>
+    <div class="num"><b>93</b><span>CAINE'S AGE</span></div>
+    <div class="num"><b>$96+</b><span>BRENT CRUDE / BARREL</span></div>
+    <div class="num"><b>7.9%</b><span>INDIA GDP GROWTH</span></div>
+    <div class="num"><b>850</b><span>SEATS IN DELIMITATION BILL</span></div>
+    <div class="num"><b>6.8</b><span>MEXICO QUAKE MAGNITUDE</span></div>
+  </div>
+
+</div>
+</body></html>
